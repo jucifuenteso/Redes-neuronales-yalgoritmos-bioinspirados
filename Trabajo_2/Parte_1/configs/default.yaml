@@ -10,7 +10,7 @@ paths:
   tables: reports/tables
 
 data:
-  download_date: "AAAA-MM-DD"     # <- COMPLETAR con la fecha real de descarga (el enunciado la exige)
+  download_date: "2026-10-30"     # <- COMPLETAR con la fecha real de descarga (el enunciado la exige)
   sample_frac: 1.0                # <1.0 para submuestrear (modo demostración)
   use_lc_pricing: false           # false = NO usar int_rate/grade (los fija Lending Club; ver docs/guia_conceptual.md)
   split:

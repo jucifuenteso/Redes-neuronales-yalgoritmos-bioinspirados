@@ -7,8 +7,8 @@
   "MLP": {
     "n_configuraciones": 30,
     "segundos_busqueda": 207.766042470932,
-    "segundos_corridas_finales": 115.65787982940674,
-    "n_semillas": 5,
+    "segundos_corridas_finales": 401.1939127445221,
+    "n_semillas": 30,
     "n_params": 6273,
     "config": {
       "hidden": [
