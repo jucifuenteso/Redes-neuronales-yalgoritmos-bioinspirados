@@ -15,7 +15,7 @@ from pdmodel.app_logic import ScoringService
 
 # TODO: reemplazar por los enlaces reales del equipo
 LINK_REPORTE = "https://redes-neuronales-yalgoritmos-bioinspirados-aiapuforpvjyjh7tuh2.streamlit.app/"
-
+LINK_VIDEO = "https://example.com/video-promocional"
 
 st.set_page_config(page_title="¿Me prestas?", page_icon="💳", layout="wide")
 MODELS = ROOT / os.environ.get("MODELS_DIR", "models")
